@@ -1,0 +1,60 @@
+RISET: MANFAAT LATIHAN BEBAN (bahan konten FIT AT 40)
+Dikumpulkan 9 Des 2026. Semua angka di bawah ada sumbernya. Jangan ubah angkanya waktu dijadiin konten.
+
+1. OTOT MENYUSUT SEJAK UMUR 30
+   - Massa otot berkurang sekitar 3-8% per dekade setelah umur 30, dan makin cepat setelah 60.
+     Sumber: Volpi et al., "Muscle tissue changes with aging", NIH/PMC (PMC2804956)
+   - Orang dewasa yang gak aktif kehilangan 3-8% massa otot per dekade, dibarengi metabolisme
+     istirahat yang turun dan lemak yang numpuk.
+     Sumber: Westcott 2012, "Resistance training is medicine", Current Sports Medicine Reports (PubMed 22777332)
+
+2. 10 MINGGU LATIHAN BEBAN BISA BIKIN BEDA
+   - +1,4 kg massa tanpa lemak, metabolisme istirahat naik 7%, lemak turun 1,8 kg.
+     Sumber: Westcott 2012 (PubMed 22777332). Kata aslinya "may" (bisa), jadi jangan ditulis "pasti".
+
+3. RISIKO KEMATIAN DINI & PENYAKIT LEBIH RENDAH
+   - Latihan penguatan otot dikaitkan dengan risiko 10-17% lebih rendah untuk kematian dari
+     semua sebab, penyakit jantung, kanker, dan diabetes.
+   - Manfaat paling besar terlihat di sekitar 30-60 menit per minggu.
+   - Digabung sama kardio: risiko kematian 40% lebih rendah (vs gak ngapa-ngapain).
+     Sumber: Momma et al. 2022, British Journal of Sports Medicine (meta-analisis 16 studi kohort)
+   - CATATAN: ini studi observasi = "dikaitkan dengan", bukan "menyebabkan".
+
+4. GULA DARAH & DIABETES TIPE 2
+   - Membantu turunin lemak perut (visceral), HbA1c, dan bikin tubuh lebih sensitif insulin.
+     Sumber: Westcott 2012
+   - Risiko diabetes turun tajam sampai sekitar 60 menit/minggu latihan otot.
+     Sumber: Momma et al. 2022, BJSM
+
+5. JANTUNG & PEMBULUH DARAH
+   - Bisa nurunin tekanan darah istirahat, kolesterol LDL dan trigliserida, serta naikin HDL.
+     Sumber: Westcott 2012
+
+6. TULANG LEBIH KUAT
+   - Studi nunjukin kepadatan tulang naik 1-3%.
+     Sumber: Westcott 2012
+
+7. MENTAL: GEJALA DEPRESI BERKURANG
+   - Meta-analisis 33 uji klinis (1.877 orang): latihan beban dikaitkan dengan penurunan gejala
+     depresi yang signifikan, efeknya sedang.
+     Sumber: Gordon et al. 2018, JAMA Psychiatry
+   - Update 2025: 80 uji klinis (6.123 orang), efeknya sedang dan lebih besar dari beberapa
+     aktivitas lain termasuk kardio.
+     Sumber: JAMA Network Open (meta-analisis latihan beban untuk gejala depresi)
+
+8. BADAN LEBIH ENAK DIPAKE SEHARI-HARI
+   - Fisik lebih kuat, gerak lebih terkontrol, jalan lebih cepat, lebih mandiri, fungsi kognitif
+     dan rasa percaya diri juga membaik.
+   - Bisa bantu ngurangin sakit punggung bawah dan nyeri sendi (arthritis).
+     Sumber: Westcott 2012
+
+BERAPA BANYAK YANG DISARANIN?
+   - WHO 2020: latihan otot dengan intensitas sedang atau lebih, minimal 2 hari per minggu,
+     melatih semua kelompok otot besar.
+   - Umur 65+: 3 hari per minggu, dengan fokus kekuatan dan keseimbangan untuk mencegah jatuh.
+     Sumber: WHO 2020 Guidelines on physical activity (PMC7719906); CDC, NHS
+
+ATURAN WAKTU DIJADIIN KONTEN (sesuai brand kit):
+   - Pake kata "bisa / dikaitkan dengan", jangan "pasti / menyembuhkan".
+   - Jangan klaim angka hasil pribadi yang gak ada datanya.
+   - Tambahin disclaimer: "Bukan saran medis. Ada kondisi kesehatan? Konsultasi dokter dulu."

@@ -1,0 +1,22 @@
+# Media berat & musik: tidak disimpan di repo publik
+*.mp4
+*.mov
+*.mkv
+*.mp3
+*.wav
+*.m4a
+*.zip
+*.onnx
+__pycache__/
+.env
+.env.*
+
+# Privasi: konten anak-anak, interview narasumber, rekan kantor
+*DadMode*
+*Nantes*
+*AKAR*
+*Ultah10*
+Cek_Izzi_No4*
+*MiniInterview_MicroManage_*
+Caption_MiniInterview*
+*FireDrill*

@@ -1,0 +1,88 @@
+BRIEF VIDEO: "SIBUK? LATIHAN 3X SEMINGGU CUKUP." (versi muka lu)
+Durasi: ±60 detik · 9:16 · Backsound: Ku Kan Terus Maju (mulai 1:16)
+Rekam: Kamis 10 Des pas latihan · Posting: Kamis 18.00 (kalau klip masuk ≤15.00) atau Minggu 18.00
+
+=====================================================================
+KONSEP
+"Orang sibuk juga bisa fit." Lu = buktinya. Penonton lihat lu yang
+beneran latihan, bukan cuma grafik. Teks + list tetap dari versi yang
+udah ada, maskot mini-Izzi nongol kecil di pojok buat ekspresi.
+Tanpa voice over (tulisan aja), kecuali opsional di penutup.
+
+Gaya visual: klip lu full layar, digelapin bagian atas buat teks
+(Bebas putih + 1 kata lime). Potongan klip ngikutin ketukan lagu.
+
+=====================================================================
+SKENARIO (urutan di video)
+
+DETIK  | YANG KELIHATAN                         | TEKS DI LAYAR                        | KLIP
+-------|----------------------------------------|--------------------------------------|------
+0–3    | Lu jalan masuk gym sambil lihat jam/HP | SIBUK? LATIHAN 3X SEMINGGU CUKUP.    | A1
+3–5    | Close-up muka, angkat 3 jari ke kamera | (lanjutan teks hook)                 | A2
+5–8    | Lu pasang plate / siap-siap            | 3 HARI. SEMUA OTOT KENA.             | E1
+8–17   | HARI 1: tiap gerakan ±2 dtk            | HARI 1 · FULL BODY + nama gerakan    | B1–B4
+       |   squat → bench → pull-up → leg curl   |   (list nyala satu-satu)             |
+17–24  | HARI 2: deadlift → single-leg → perut  | HARI 2 · KAKI & CORE                 | C1–C3
+24–32  | HARI 3: row → shoulder → arms          | HARI 3 · UPPER BODY                  | D1–D3
+32–36  | Lu istirahat, minum, lihat timer       | CONTOH JADWAL: SEN · RAB · JUM       | E2
+36–46  | Aturan main, 4 kartu angka:            |                                      |
+       |   2–3 SET                              |                                      | B1/C1 (lanjutan rep)
+       |   6–10 REPS / 10–15 gerakan kecil      |                                      | D3
+       |   CARDIO setelahnya / hari lain        |                                      | E3
+       |   60–90 MENIT, pake superset           |                                      | E2
+46–51  | Lu duduk, lap keringat, napas          | JUJUR SAMA DIRI SENDIRI.             | F1
+51–56  | Lu lihat kamera, kasih jempol          | LU LATIHAN BERAPA KALI SEMINGGU?     | F1/F2
+       |                                        | + "Follow buat tips berikutnya"      |
+56–60  | End card brand + maskot                | @izzi_zean                           | –
+
+=====================================================================
+SHOT LIST (centang di gym)
+
+SETTING KAMERA
+- Vertikal 9:16, 1080p/4K, 30 atau 60fps.
+- HP di tripod/rak, setinggi dada, serong ±45°.
+- Badan full kelihatan dari kepala sampai kaki (kecuali close-up).
+- Cahaya dari depan/samping, jangan membelakangi jendela/lampu.
+- Tiap klip 4–6 detik (2–3 rep). Rekam 2x biar ada pilihan.
+- Pake KAOS PUTIH biar nyambung sama maskot.
+
+A. HOOK (paling penting)
+[ ] A1  Jalan masuk gym, lihat jam tangan / HP, gaya buru-buru (5 dtk)
+[ ] A2  Close-up dada ke atas, lihat lensa, angkat 3 jari (3 dtk)
+
+B. HARI 1
+[ ] B1  Squat
+[ ] B2  Bench press
+[ ] B3  Pull-up atau lat pulldown
+[ ] B4  Leg curl
+
+C. HARI 2
+[ ] C1  Deadlift
+[ ] C2  Single-leg squat / Bulgarian split squat
+[ ] C3  Perut: plank / crunch / leg raise
+
+D. HARI 3
+[ ] D1  Row (cable / dumbbell)
+[ ] D2  Shoulder press
+[ ] D3  Bicep curl atau tricep pushdown
+
+E. B-ROLL
+[ ] E1  Pasang / ganti plate beban (close-up tangan)
+[ ] E2  Istirahat: minum, lihat timer di HP
+[ ] E3  Cardio: treadmill / sepeda / jalan cepat
+
+F. PENUTUP
+[ ] F1  Selesai latihan, lap keringat, lihat kamera, jempol (5 dtk)
+[ ] F2  OPSIONAL ngomong ke kamera:
+        "Lu latihan berapa kali seminggu? Jawab di komen." (5 dtk)
+
+Total ±17 klip pendek. Waktu rekam tambahan ±15 menit di sela set.
+
+=====================================================================
+CATATAN
+- Beban ringan aja buat rekaman, yang penting gerakan bener & rapi.
+- Audio gym gak dipake (kecuali F2), jadi berisik gak masalah.
+- Orang lain jangan sampai mukanya jelas kelihatan tanpa izin.
+- Kalau ada gerakan yang gak bisa (alat penuh dll), skip aja,
+  gw tutup pake grafik list yang lama.
+- Kirim lewat WhatsApp sebagai DOKUMEN (bukan video) biar gak dikompres.
