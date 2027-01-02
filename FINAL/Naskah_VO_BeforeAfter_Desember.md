@@ -1,85 +1,80 @@
-# Naskah VO: Before–After @izzi_zean (Desember 2026 → Januari 2027) · v2
+# Naskah VO: Before–After @izzi_zean · v3 (3 babak)
+
+Perubahan dari v2: screenshot grid awal Desember nunjukin postingan lu **udah rapi** (brand kit, font, lime, MY SOUND), tapi views-nya tetap 60–220. Jadi ceritanya dibikin 3 babak biar jujur, dan ini malah lebih kuat:
+**Before (asal) → Rapi + konsisten (masih sepi) → Format baru (meledak).**
 
 ## Format video
 | | |
 |---|---|
 | Rasio | 9:16 vertikal, 1080×1920, 30fps |
-| Durasi | sekitar 45 detik |
-| Audio | VO lu + musik pelan (versi MySound pakai lagu lu, versi SuaraAsli cuma VO) |
-| Gaya | artsy brand kit: grade gelap hangat, grain, teks kinetik di bawah, kartu bracket lime, whoosh di tiap pindah bagian |
-| Before vs After | bagian BEFORE dibikin pudar/abu-abu dan teksnya polos. Bagian AFTER full warna dengan gaya brand kit. Perbedaannya harus kelihatan tanpa dijelasin. |
-| Teks | tidak menutupi muka. Label kecil `BEFORE` / `AFTER` di pojok kiri atas |
+| Durasi | sekitar 48 detik |
+| Audio | VO lu + musik pelan (MySound pakai lagu lu, SuaraAsli cuma VO) |
+| Gaya | artsy brand kit: grade gelap hangat, grain, teks kinetik di bawah, kartu bracket lime, whoosh tiap pindah babak |
+| Tiap babak beda rasa | Babak 1 pudar/abu-abu, teks polos · Babak 2 warna brand kit tapi "diam" (grid statis) · Babak 3 full gerak, artsy, cepat |
+| Label | pojok kiri atas: `BABAK 1 · ASAL` / `BABAK 2 · RAPI` / `BABAK 3 · FORMAT BARU` |
+| Teks | tidak menutupi muka |
+| Privasi | tile foto anak (Match Day futsal) diblur atau di-crop dari screenshot grid |
 | Akhir | progress bar 348/500 + pill follow + MINI IZZI |
 
 Framework: **Stakes → Big Question → Head Fake → Rehook.**
 
-## Data (Instagram Insights via Windsor, dicek 2 Jan 2027)
-| Angka | Nilai |
-|---|---|
-| Follower | 181 (7 Des) → **348** (screenshot profil 2 Jan) |
-| Konsistensi | **32 postingan dalam 29 hari** (4 Des – 1 Jan), posting di **22 hari** |
-| Reach reel awal Desember | 40–150 per video |
-| Mini Interview Part 1 | 1.637 reach |
-| **Mini Interview Part 2** (screenshot Insights) | **110.286 views · 86.266 viewers · 3,8K like · 3,5K save · 775 share · 482 repost · 163 follow · rata-rata ditonton 19 dtk** |
+## Data
+| Angka | Nilai | Sumber |
+|---|---|---|
+| Follower | 181 (7 Des) → **348** | catatan 7 Des + screenshot profil 2 Jan |
+| Konsistensi | **32 postingan dalam 29 hari** (4 Des – 1 Jan), posting di 22 hari | Insights via Windsor |
+| Views postingan rapi awal Des | **60–223** per video | screenshot grid |
+| **Mini Interview Part 2** | **110.286 views · 86.266 viewers · 3,5K save · 775 share · +163 follow** | screenshot Insights |
 
 ---
 
 ## 1. STAKES (0–4 dtk)
 **VO:** "Sebulan lalu, follower gw 181."
-**Teks:** `181` (putih) → angka muter → **`348`** (lime, glow)
+**Teks:** `181` → angka muter → **`348`** (lime, glow)
 **Visual:** screenshot profil sekarang, zoom ke jumlah follower
 
 ## 2. BIG QUESTION (4–9 dtk)
-**VO:** "Satu video gw ditonton seratus sepuluh ribu kali. Padahal biasanya cuma enam puluhan. Apa yang berubah?"
-**Teks:** `±60 views` → **`110.286 VIEWS`** · kartu bracket: *apa yang berubah?*
-**Visual:** cuplikan Part 2 yang viral (2 detik), cut ke kartu
+**VO:** "Satu video gw ditonton seratus sepuluh ribu kali. Apa yang berubah?"
+**Teks:** **`110.286 VIEWS`** · kartu bracket: *apa yang berubah?*
+**Visual:** cuplikan Part 2 (2 dtk) → kartu
 
-## 3. KONSISTENSI (9–16 dtk)
-**VO:** "Satu hal yang nggak pernah berubah: gw tetep posting. Tiga puluh dua postingan dalam sebulan."
-**Teks:** **`32 POSTINGAN · 29 HARI`**
-**Visual:** kalender Desember animasi. Tiap hari posting nyala lime satu per satu (22 kotak), diiringi tik-tik cepat. Di belakang: montase cepat thumbnail semua postingan.
+## 3. BABAK 1 · ASAL (9–15 dtk)
+**VO:** "Dulu gw posting asal. Rekam, kasih lagu, posting."
+**Teks:** `rekam → lagu → posting` (polos)
+**Visual:** grid / klip **sebelum Desember**, pudar abu-abu *(butuh screenshot grid November)*
 
-## 4. HEAD FAKE (16–22 dtk)
-**VO:** "Tapi awal Desember, reach gw tetep empat puluhan. Ternyata konsisten aja… nggak cukup."
-**Teks:** `KONSISTEN = VIRAL?` → dicoret → **`BELUM CUKUP.`**
-**Visual:** kartu bracket, whoosh
+## 4. BABAK 2 · RAPI + KONSISTEN (15–24 dtk)
+**VO:** "Desember gw beresin semuanya. Satu gaya, satu warna, satu font. Tiga puluh dua postingan dalam sebulan. Rapi. Konsisten."
+**Teks:** `SATU GAYA` · **`32 POSTINGAN · 29 HARI`**
+**Visual:** screenshot grid awal Des (yang lu kirim) slide pelan ke atas + kalender Desember, tiap hari posting nyala lime
 
-## 5. BEFORE: FORMAT LAMA (22–28 dtk)
-**VO:** "Dulu formatnya asal. Rekam, kasih lagu, caption 'gaskeun', posting."
-**Teks:** label `BEFORE` · tiga poin polos (font standar, putih):
-`rekam → lagu → posting` · `caption: "gaskeun!"` · `reach: 40–150`
-**Visual:** 3 klip lama (awal Des), pudar/abu-abu, potongan kasar tanpa transisi
+## 5. HEAD FAKE (24–29 dtk)
+**VO:** "Tapi views-nya? Tetap seratusan. Ternyata rapi dan konsisten aja… belum cukup."
+**Teks:** angka views grid muncul satu-satu: `72` `111` `66` `60` `99`… → kartu: `RAPI + KONSISTEN = VIRAL?` → dicoret → **`BELUM CUKUP.`**
+**Visual:** zoom ke angka views di grid, terus kartu bracket
 
-## 6. AFTER: FORMAT BARU (28–38 dtk)
-**VO:** "Sekarang tiap video ada formatnya. Satu gaya yang sama, warna dan font yang sama. Tiap video ada hook, ada pertanyaan, ada jawaban. Dan topiknya nyambung ke hidup orang, bukan cuma gw."
-**Teks:** label `AFTER` · poin muncul satu-satu (gaya brand kit):
-`01 SATU GAYA` · `02 HOOK → PERTANYAAN → JAWABAN` · `03 NYAMBUNG KE HIDUP ORANG`
-**Visual:** split-screen atau cepat gonta-ganti 4 format baru, masing-masing 2 detik dengan label kecil:
-- `DAILY GRIND`: reel latihan versi brand kit
-- `TIPS`: reel daftar (contoh: warming up vs stretching)
-- `MINI INTERVIEW`: Part 2
-- `ARTSY`: Sabrina vs Cicilia
+## 6. BABAK 3 · FORMAT BARU (29–39 dtk)
+**VO:** "Yang gw ubah terakhir: isinya. Gw berhenti ngomongin diri gw doang. Gw mulai ngobrol sama orang, soal masalah yang dialamin semua orang kantor. Tiap video ada hook, ada pertanyaan, ada jawaban."
+**Teks:** `BUKAN CUMA "GW"` → `01 NGOBROL SAMA ORANG` · `02 MASALAH SEMUA ORANG` · `03 HOOK → PERTANYAAN → JAWABAN`
+**Visual:** full warna, cepat: Mini Interview Part 1 → Part 2 → Sabrina vs Cicilia (artsy)
 
-## 7. BUKTI (38–42 dtk)
-**VO:** "Hasilnya: satu mini interview ditonton delapan puluh enam ribu orang. Tiga ribu lima ratus nge-save. Seratus enam puluh tiga orang langsung follow."
-**Teks:** **`86.266 VIEWERS`** · **`3,5K SAVE`** · **`+163 FOLLOW`** (muncul satu-satu)
+## 7. BUKTI (39–44 dtk)
+**VO:** "Hasilnya: delapan puluh enam ribu orang nonton. Tiga ribu lima ratus nge-save. Seratus enam puluh tiga langsung follow."
+**Teks:** **`86.266 VIEWERS`** · **`3,5K SAVE`** · **`+163 FOLLOW`**
 **Visual:** screenshot Insights Part 2
 
-## 8. REHOOK / CTA (42–46 dtk)
-**VO:** "Konsistennya tetep. Formatnya yang naik level. Target gw lima ratus. Follow, lihat sendiri prosesnya."
-**Teks:** `348 / 500` + progress bar lime · pill **FOLLOW BUAT LIHAT PROSESNYA**
+## 8. REHOOK / CTA (44–48 dtk)
+**VO:** "Rapi itu modal. Konsisten itu wajib. Tapi yang bikin orang berhenti scroll: isinya. Target gw lima ratus. Follow, lihat sendiri prosesnya."
+**Teks:** `RAPI · KONSISTEN · ISI` → `348 / 500` + progress bar lime · pill **FOLLOW BUAT LIHAT PROSESNYA**
 **Visual:** foto gym terbaru ("just trying to stay consistent") + MINI IZZI
 
 ---
 
 ## Cara rekam VO
-- Rekam di tempat sepi, HP 15–20 cm dari mulut (Voice Memos cukup).
-- Baca santai kayak ngobrol. Kasih jeda 1 detik di antara tiap bagian, biar gampang dipotong.
-- Kalimat boleh diganti pakai gaya lu sendiri. Angkanya jangan diubah.
+- Tempat sepi, HP 15–20 cm dari mulut (Voice Memos cukup).
+- Baca santai, jeda 1 detik di antara tiap nomor.
+- Kalimat boleh diganti pakai gaya lu. Angkanya jangan diubah.
 
-## Yang perlu lu kirim
-1. **File VO**
-2. **Screenshot Insights Part 2** (reach, views, save)
-3. **Screenshot profil sekarang** (kelihatan 349 follower)
-4. **Screenshot grid lama**: scroll ke postingan awal Desember
-5. (Opsional) 2–3 klip gym lama buat bagian BEFORE
+## Yang masih dibutuhkan
+1. **Rekaman VO** (naskah v3 ini)
+2. **Screenshot grid sebelum Desember** (November atau lebih lama), buat Babak 1
