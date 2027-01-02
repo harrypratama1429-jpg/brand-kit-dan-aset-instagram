@@ -9,29 +9,29 @@
 | Gaya | artsy brand kit: grade gelap hangat, grain, teks kinetik di bawah, kartu bracket lime, whoosh di tiap pindah bagian |
 | Before vs After | bagian BEFORE dibikin pudar/abu-abu dan teksnya polos. Bagian AFTER full warna dengan gaya brand kit. Perbedaannya harus kelihatan tanpa dijelasin. |
 | Teks | tidak menutupi muka. Label kecil `BEFORE` / `AFTER` di pojok kiri atas |
-| Akhir | progress bar 349/500 + pill follow + MINI IZZI |
+| Akhir | progress bar 348/500 + pill follow + MINI IZZI |
 
 Framework: **Stakes → Big Question → Head Fake → Rehook.**
 
 ## Data (Instagram Insights via Windsor, dicek 2 Jan 2027)
 | Angka | Nilai |
 |---|---|
-| Follower | 181 (7 Des) → **349** (2 Jan) |
+| Follower | 181 (7 Des) → **348** (screenshot profil 2 Jan) |
 | Konsistensi | **32 postingan dalam 29 hari** (4 Des – 1 Jan), posting di **22 hari** |
 | Reach reel awal Desember | 40–150 per video |
 | Mini Interview Part 1 | 1.637 reach |
-| **Mini Interview Part 2** | **83.405 reach · 109.811 views · 3.857 like · 3.517 save · 775 share** |
+| **Mini Interview Part 2** (screenshot Insights) | **110.286 views · 86.266 viewers · 3,8K like · 3,5K save · 775 share · 482 repost · 163 follow · rata-rata ditonton 19 dtk** |
 
 ---
 
 ## 1. STAKES (0–4 dtk)
 **VO:** "Sebulan lalu, follower gw 181."
-**Teks:** `181` (putih) → angka muter → **`349`** (lime, glow)
+**Teks:** `181` (putih) → angka muter → **`348`** (lime, glow)
 **Visual:** screenshot profil sekarang, zoom ke jumlah follower
 
 ## 2. BIG QUESTION (4–9 dtk)
-**VO:** "Satu video gw ditonton seratus sembilan ribu kali. Padahal biasanya cuma enam puluhan. Apa yang berubah?"
-**Teks:** `±60 views` → **`109.811 VIEWS`** · kartu bracket: *apa yang berubah?*
+**VO:** "Satu video gw ditonton seratus sepuluh ribu kali. Padahal biasanya cuma enam puluhan. Apa yang berubah?"
+**Teks:** `±60 views` → **`110.286 VIEWS`** · kartu bracket: *apa yang berubah?*
 **Visual:** cuplikan Part 2 yang viral (2 detik), cut ke kartu
 
 ## 3. KONSISTENSI (9–16 dtk)
@@ -61,13 +61,13 @@ Framework: **Stakes → Big Question → Head Fake → Rehook.**
 - `ARTSY`: Sabrina vs Cicilia
 
 ## 7. BUKTI (38–42 dtk)
-**VO:** "Hasilnya: satu mini interview dapet delapan puluh tiga ribu orang. Tiga ribu lima ratus nge-save."
-**Teks:** **`83.405 REACH`** · **`3.517 SAVE`**
+**VO:** "Hasilnya: satu mini interview ditonton delapan puluh enam ribu orang. Tiga ribu lima ratus nge-save. Seratus enam puluh tiga orang langsung follow."
+**Teks:** **`86.266 VIEWERS`** · **`3,5K SAVE`** · **`+163 FOLLOW`** (muncul satu-satu)
 **Visual:** screenshot Insights Part 2
 
 ## 8. REHOOK / CTA (42–46 dtk)
 **VO:** "Konsistennya tetep. Formatnya yang naik level. Target gw lima ratus. Follow, lihat sendiri prosesnya."
-**Teks:** `349 / 500` + progress bar lime · pill **FOLLOW BUAT LIHAT PROSESNYA**
+**Teks:** `348 / 500` + progress bar lime · pill **FOLLOW BUAT LIHAT PROSESNYA**
 **Visual:** foto gym terbaru ("just trying to stay consistent") + MINI IZZI
 
 ---
